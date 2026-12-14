@@ -1,0 +1,66 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.6in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.2em, topsep=2pt, itemsep=2pt, parsep=0pt}
+
+\newcommand{\cvsection}[1]{\vspace{8pt}\textbf{\Large #1}\par\vspace{2pt}\hrule\vspace{4pt}}
+\newcommand{\cvrole}[4]{\textbf{#1} \textit{-- #2} \hfill \textit{#4}\\\textbf{#3}\par}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \textbf{Quinn Fargen}}\\[4pt]
+  \href{mailto:quinnfargen@gmail.com}{quinnfargen@gmail.com} $|$
+  \href{https://quinnfargen.com}{quinnfargen.com} $|$
+  Sioux Falls, SD $|$ 605-695-0692
+\end{center}
+
+\cvsection{SUMMARY}
+Analytics Engineer with 8 years in financial services data warehousing, specializing in dimensional modeling and source-of-truth data consolidation that powers efficient reporting and predictive modeling. Led an enterprise Snowflake migration that involved 25 distinct processor data sources. Proficient in data modeling, query and pipeline optimization with both analytical and transactional databases.
+
+\cvsection{EXPERIENCE}
+\cvrole{The Bancorp}{Sioux Falls, SD}{Data Warehouse Analyst}{May 2024 -- Present}
+\begin{itemize}
+  \item Led the enterprise data warehouse migration from SAS to Snowflake, consolidating 25 distinct processor sources into a unified, governed architecture that serves as the company's analytical source of truth.
+  \item Optimized the data model for reporting efficiently on the billions of transactions directly and built out aggregate grains for timely queries.
+  \item Consolidated business-line data sources and resolved shared entities into a centralized model, then delivered governed data feeds into AML NICE Actimize platform.
+  \item Developed data quality frameworks catching source file issues before they propagated downstream and coordinating corrections with program managers.
+  \item Cut Snowflake credit usage 25\% by right-sizing warehouses and aligning compute and query thresholds.
+  \item Used Codex to scaffold new processor integrations off existing code patterns, cutting build time per source while validating results against known-good outputs to guarantee accuracy.
+\end{itemize}
+
+\vspace{4pt}
+\cvrole{Vervent Card}{Sioux Falls, SD}{Data Modeling Manager}{Feb 2018 -- Apr 2024}
+\begin{itemize}
+  \item Served as primary data SME for a data science division that more than tripled in size by mentoring analysts and defining the modeling and documentation standards adopted across the team.
+  \item Managed a 30TB SQL Server data warehouse, owning architecture, ETL, and reporting infrastructure.
+  \item Re-architected a critical 1,800 column data source through ETL and table redesign, improving query performance and reducing storage 50\%.
+  \item Built a Power BI reporting framework and supporting data models while migrating hundreds of legacy SSRS reports.
+\end{itemize}
+
+\cvsection{EDUCATION}
+\textbf{South Dakota State University} \textit{-- Brookings, SD}\\
+M.S. Data Science \hfill \textit{May 2019}\\
+B.S. Mathematics, Minors: Accounting \& Statistics \hfill \textit{Dec 2017}
+
+\cvsection{CERTIFICATIONS}
+SnowPro Core -- Snowflake \hfill \textit{Apr 2024}\\
+Azure Data Fundamentals DP-900 -- Microsoft \hfill \textit{Feb 2024}
+
+\cvsection{TECHNICAL SKILLS}
+\textbf{Warehouses \& Databases:} Snowflake (RBAC, VMs, Cloning), PostgreSQL, SQL Server\\
+\textbf{Transformation \& Orchestration:} dbt (incremental models, tests, CI/CD), Python, Airflow, Kestra, Docker, Git, Erwin\\
+\textbf{Modeling \& Analytics:} Dimensional Modeling, Data Migration, Data Quality \& Observability, Feature Engineering, Normalization, Predictive Modeling
+
+\cvsection{PROJECTS}
+\textbf{Sports Analytics Platform.} Full-stack data application collecting pro and college sports data into Postgres, transformed with dbt and orchestrated with Kestra. Self-hosted FastAPI backend with a companion SwiftUI iOS application.\\[3pt]
+\textbf{Synthetic Sales Reporting.} Ingested synthetic sales data into an Azure database orchestrated with Airflow; self-hosted Metabase to model and visualize the results to a public website.
+
+\end{document}
